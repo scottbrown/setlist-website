@@ -29,7 +29,7 @@ jobs:
         run: marp slides.md --html --output dist/index.html
 
       - name: Upload artifact for GitHub Pages
-        uses: actions/upload-pages-artifact@v3.0.1
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: ./dist
 
